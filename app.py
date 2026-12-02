@@ -20,7 +20,7 @@ try:
 except ImportError:
     DOCX_AVAILABLE = False
 
-DEFAULT_CLAUDE_MODEL = "claude-sonnet-4-5-20250929"
+DEFAULT_CLAUDE_MODEL = "claude-sonnet-5-5"
 
 # Détection de langue
 try:
